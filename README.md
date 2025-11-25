@@ -62,7 +62,7 @@ Shows weekly fluctuations and consistency of orders.
 
 🛠️ **Tools & Techniques Used**
 
-**✔ Microsoft Excel (Primary Tool)**
+**✔ Microsoft Excel**
 
 Data Cleaning
 
@@ -98,3 +98,4 @@ Customers maintain a positive satisfaction rating (~4.3).
 
 📸 **Dashboard Preview**
 
+![Image](https://github.com/user-attachments/assets/0aa083a8-9a38-4930-b0aa-dc412405d3ab)
